@@ -1,0 +1,14 @@
+[package]
+name = "dns-sniffer"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+default = ["tokio"]
+tokio = ["dep:tokio"]
+
+[dependencies]
+cbpf-assembly = { version = "0.1", features = ["libc"] }
+libc = "0.2"
+thiserror = "2"
+tokio = { version = "1", features = ["net", "sync", "rt"], optional = true }

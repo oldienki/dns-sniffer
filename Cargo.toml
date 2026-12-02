@@ -2,7 +2,12 @@
 name = "dns-sniffer"
 version = "0.1.0"
 edition = "2024"
-
+authors = [ "Alexey Sudachen (oldienki)"]
+description = "A lightweight, Linux-focused Rust library for passively capturing cleartext DNS responses on layer-2 network interfaces"
+readme = "README.md"
+repository = "https://github.com/oldienki/dns-sniffer"
+license = "MIT OR Apache-2.0"
+exclude = ["/docs", "/agentic", "/project"]
 [features]
 default = ["tokio"]
 tokio = ["dep:tokio"]

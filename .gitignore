@@ -12,3 +12,6 @@ __pycache__
 !.idea/*.iml
 !.idea/modules.xml
 
+/skills
+/Cargo.lock
+/projects
